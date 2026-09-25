@@ -4,6 +4,8 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 from app.db.base import Base, TimestampMixin
 
 
+import utils.transport
+import utils.session
 class DiagnosticTest(Base, TimestampMixin):
     __tablename__ = "diagnostic_tests"
 
